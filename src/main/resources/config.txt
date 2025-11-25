@@ -1,0 +1,9 @@
+# platformArea(m2) maxWeight(kg) loadTimeSec crossingTimeSec unloadTimeSec returnTimeSec
+50 10000 10 20 8 5
+
+# vehicle entries: type area(m2) weight(kg) arrivalDelaySec id(optional)
+CAR 10 1200 0 A1
+TRUCK 20 4000 2 T1
+CAR 12 1300 3 A2
+TRUCK 22 4200 4 T2
+CAR 11 1250 5 A3
